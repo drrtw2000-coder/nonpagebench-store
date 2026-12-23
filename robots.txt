@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drrtw2000-coder.github.io/nonpagebench-store/sitemap.xml
