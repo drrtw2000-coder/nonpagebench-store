@@ -1,0 +1,28 @@
+# Seed Tools
+> Practical digital kits with free proof engines and honest limits stated up front.
+
+Canonical storefront: https://drrtw2000-coder.github.io/nonpagebench-store/
+Public request tracker: https://github.com/drrtw2000-coder/nonpagebench-store/issues
+
+## Live products (Polar checkout, USD one-time, no subscriptions)
+- Workflow Vault — $25. 12 n8n workflow templates + 4 written Make recipes (19-file ZIP, 79,761 bytes). Importability verified in Docker n8n 3.7.4: 12/12 imported and listed. Instant ZIP download after purchase via Polar File Download benefit. Limits: importability only; not executed against live third-party services; buyer supplies credentials; Make recipes are written guides, not importable blueprints.
+- Trade Quote Widget — $39. Embeddable instant estimate range widget for local-trade websites (13 files, 50,623 bytes; 65 offline tests, 30/30 in buyer ZIP). Instant ZIP download after purchase via Polar File Download benefit. Limits: estimates only, not a booking/payment/CRM system; no backend; buyer supplies prices/config.
+- Env Guard Pro — $29. Optional Pro license for the Env Guard VS Code extension (report export, .env.example generation, custom rules, ignored names). Free core VSIX is on the GitHub v0.1.0 release. Instant free activation guide via Polar File Download benefit; the signed offline EG1... license key is sent manually by email after purchase. Limits: not a complete secret scanner; offline entitlement prompt not DRM; Visual Studio Marketplace listing not live yet.
+- Previews not yet purchasable: Agent Rules Pack ($20), Workers SaaS Starter ($49), Plainbench Sections ($59). Their Buy buttons are placeholders.
+
+## Free proof engines (inspect before buying)
+- EnvGuard PCC CLI + composite GitHub Action (MIT, 24/24 tests, release v1.0.0): https://github.com/drrtw2000-coder/env-guard-pcc — lexical static attack-graph prover for secret names across .env files, MCP configs, SKILL.md/AGENTS.md, Cursor rules and workflow steps; emits JSON/SARIF; never prints secret values and never executes repo code.
+- n8n-prove Docker import receipt: https://drrtw2000-coder.github.io/workflow-vault-preview/n8n-prove-receipts.json
+- Live Trade Quote configurator (client-side, no network calls from the configurator): https://drrtw2000-coder.github.io/local-trade-quote-preview/#configure
+- Workflow Vault buyer preview: https://drrtw2000-coder.github.io/workflow-vault-preview/
+- Free Env Guard core VSIX: https://github.com/drrtw2000-coder/env-guard/releases/tag/v0.1.0
+
+## Zero-upfront request-first builds ($249 / $299 / $499)
+https://drrtw2000-coder.github.io/verified-build-clearinghouse/
+Request an issue first via the public tracker (never include secrets, passwords, tokens or private code): agree written acceptance criteria; a tested sandbox artifact is built at $0 upfront; you pay only after you accept it. No public checkout link is shown on the page. Request-first offers: $249 Verified Build, $299 Repo Agent Hardening PR, $499 Workers + Polar Micro-App.
+
+## Honest limits
+- No customers, reviews, ratings, install counts or revenue results exist yet; none are claimed.
+- No income, outcome, uptime or security-certification guarantees.
+- Not affiliated with n8n, Make, Microsoft, the Visual Studio Marketplace or Polar beyond selling through Polar checkout.
+- Refund policy has not been published yet (owner decision); support via Polar receipt or the public issue tracker.
