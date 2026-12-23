@@ -1,0 +1,62 @@
+name: Verified build request (zero-upfront)
+description: Request a zero-upfront $249/$299/$499 verified build. Public issue — never include secrets.
+title: "[Verified build request] "
+labels: ["verified-build-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Request first, pay only after acceptance.** We agree written acceptance criteria, build and test a small sandbox artifact at $0 upfront, and send a private checkout link only if you accept the tested result. If you decline, you pay nothing.
+
+        **This issue is public.** Do not post passwords, API keys, tokens, `.env` values, private keys, customer data or other secrets. Use redacted fixtures or describe the shape instead.
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Which build tier?
+      options:
+        - "$249 Verified Build (small focused build/artifact)"
+        - "$299 Repo Agent Hardening PR (agent config, hooks, secret broker, CI/SARIF policy)"
+        - "$499 Workers + Polar Micro-App (Cloudflare Workers API + Polar checkout/webhook)"
+        - "Not sure yet — help me pick"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What outcome do you need?
+      description: One or two sentences on the working result you want to see.
+      placeholder: "Example: a quote form endpoint that validates input and posts to our CRM"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Public repo URL (or stack summary if private)
+      placeholder: "https://github.com/you/repo — or: Next.js + Supabase, no public repo"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria (how we both know it is done)
+      description: List the concrete checks the tested sandbox must pass before you would pay.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Stack, constraints and deadline
+      description: Languages/frameworks, tools in use (Claude Code, Cursor, Codex, MCP, n8n, Cloudflare, Polar, etc.), deadline, and anything explicitly out of scope.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Please confirm
+      options:
+        - label: "I understand this request is public and contains no secrets, credentials or private data."
+          required: true
+        - label: "I understand there is no payment until written criteria are agreed and I accept a tested sandbox, and that the builder may decline the request."
+          required: true
+        - label: "I understand this is a specific-scope build (not a security certification, full production SaaS, uptime SLA or income guarantee)."
+          required: true
