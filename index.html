@@ -35,6 +35,7 @@
         </span>
       </a>
       <nav class="site-nav" aria-label="Primary">
+        <a href="#proof">Free proof</a>
         <a href="#products">Products</a>
         <a href="#buying">Buying</a>
         <a href="#faq">FAQ</a>
@@ -76,6 +77,36 @@
         <p class="status-strip__text"><strong>Env Guard, Workflow Vault and Trade Quote Widget are live.</strong> Download the free Env Guard core VSIX from the GitHub v0.1.0 release, or buy the optional $29 one-time Pro license through the live Polar checkout (license keys are signed and sent manually to the order email after purchase). Workflow Vault ($25) and Trade Quote Widget ($39) also have live Polar checkouts; their ZIPs are emailed manually after purchase — details are on each checkout page and the storefront <a href="https://github.com/drrtw2000-coder/nonpagebench-store/issues" target="_blank" rel="noopener noreferrer">issue tracker</a>. All checkouts are sold by the Polar seller organization shown on checkout. The other three kits are still previews: their Buy buttons are honest placeholders until the owner supplies payment links. <a href="#buying">Read how buying works</a>.</p>
       </div>
     </aside>
+
+    <section class="proof" id="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker"><span class="kicker__sq" aria-hidden="true"></span>Free proof before you buy</p>
+          <h2 id="proof-title">Run the proof engines before spending a dollar.</h2>
+          <p class="section-head__lede">Free, inspectable artifacts — not reviews or promises. Each one is built and tested locally; honest limits are stated on its page.</p>
+        </header>
+        <div class="proof-grid">
+          <article class="proof-card">
+            <p class="proof-card__index">Proof engine 01</p>
+            <h3>EnvGuard PCC attack-graph prover</h3>
+            <p>Zero-dependency Node 22+ CLI that maps secret variable/key names in <code>.env*</code>, <code>.mcp.json</code>, <code>SKILL.md</code>, <code>AGENTS.md</code>, Cursor rules, Claude settings and workflow steps onto egress sinks. Emits witness paths, JSON and SARIF 2.1.0, never prints secret values and never executes repo code. 21/21 tests pass.</p>
+            <p class="proof-card__links"><a href="https://github.com/drrtw2000-coder/env-guard-pcc" target="_blank" rel="noopener noreferrer">Open the free CLI on GitHub</a></p>
+          </article>
+          <article class="proof-card">
+            <p class="proof-card__index">Proof engine 02</p>
+            <h3>n8n-prove Docker import receipt</h3>
+            <p>All 12 Workflow Vault templates imported and listed back in a real <code>n8nio/n8n</code> 3.7.4 Docker database, with a SHA-256 attestation. Honest limit: importability only — nodes were not executed end-to-end against third-party services and credentials stay buyer-supplied.</p>
+            <p class="proof-card__links"><a href="https://drrtw2000-coder.github.io/workflow-vault-preview/n8n-prove-receipts.json" target="_blank" rel="noopener noreferrer">Read the receipt JSON</a> · <a href="https://drrtw2000-coder.github.io/workflow-vault-preview/" target="_blank" rel="noopener noreferrer">Workflow Vault preview</a></p>
+          </article>
+          <article class="proof-card">
+            <p class="proof-card__index">Proof engine 03</p>
+            <h3>Live Trade Quote configurator</h3>
+            <p>Change a business name and a service's base range in your browser; the same shipped <code>quote.js</code> re-mounts live with your numbers and can copy the JSON config. Nothing leaves the page; no cookies, storage or network calls from the configurator.</p>
+            <p class="proof-card__links"><a href="https://drrtw2000-coder.github.io/local-trade-quote-preview/#configure" target="_blank" rel="noopener noreferrer">Try the free configurator</a> · <a href="https://drrtw2000-coder.github.io/local-trade-quote-preview/" target="_blank" rel="noopener noreferrer">Trade Quote preview</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section class="products" id="products" aria-labelledby="products-title">
       <div class="wrap">

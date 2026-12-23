@@ -1157,6 +1157,66 @@ a {
   }
 }
 
+
+/* ---------- free proof engines ---------- */
+
+.proof {
+  padding-block: 44px 52px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.proof-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 18px 18px;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-light);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.proof-card__index {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+
+.proof-card h3 {
+  font-size: 1.25rem;
+  line-height: 1.18;
+}
+
+.proof-card p {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.proof-card__links {
+  margin-top: auto;
+  padding-top: 8px;
+  font-weight: 600;
+}
+
+.proof-card__links a {
+  color: var(--rust-deep);
+}
+
+@media (max-width: 860px) {
+  .proof-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
