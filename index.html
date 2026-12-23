@@ -104,7 +104,7 @@
               </a>
               <dl class="facts">
                 <div><dt>Deliverable</dt><dd><code>workflow-vault-0.1.0.zip</code> · 19 entries · 79,761 bytes</dd></div>
-                <div><dt>Verified locally</dt><dd>Validator 21/21 pass · tests 31/31 pass</dd></div>
+                <div><dt>Verified locally</dt><dd>Validator 21/21 pass · tests 31/31 pass · Docker n8n 3.7.4 import proof 12/12 (receipt on preview)</dd></div>
                 <div><dt>License status</dt><dd><strong>Applied.</strong> Workflow Vault Commercial License v1.0 (copyright 2026 <code>drrtw2000-coder</code>) ships in <code>LICENSE</code> inside the ZIP: internal business use and client projects allowed; no resale or redistribution of the template pack; provided as-is.</dd></div>
                 <div><dt>Listing status</dt><dd><strong>Live on Polar at $25 one-time</strong> (sold by the Polar seller organization shown on checkout). After purchase, reply to your Polar receipt or open a <a href="https://github.com/drrtw2000-coder/nonpagebench-store/issues" target="_blank" rel="noopener noreferrer">storefront issue</a> with your order ID and the 79,761-byte ZIP is emailed manually. No automated download link.</dd></div>
               </dl>
@@ -124,7 +124,7 @@
               <div class="info-block info-block--limits">
                 <h4>Honest limits</h4>
                 <ul class="list-limits">
-                  <li><strong>Not executed on a live n8n instance.</strong> The JSON files are structurally validated: valid JSON, required export keys, at least 3 nodes, unique node names, valid connections, no secret-like strings, and docs coverage. Test every workflow after import.</li>
+                  <li><strong>Not executed end-to-end against third-party services.</strong> The JSON files are structurally validated and all 12 import/listed successfully in real n8n 3.7.4 Docker (receipt), but nodes were not run against live Slack/Sheets/Stripe/etc. without credentials. You supply accounts/credentials; test every workflow after import.</li>
                   <li><strong>Make recipes are not importable blueprints.</strong> There are no <code>.blueprint</code> files; you build the four scenarios manually from the written steps.</li>
                   <li><strong>Bring your own accounts and credentials.</strong> No API keys, tokens, webhook IDs, spreadsheet or database IDs, or real email addresses are included.</li>
                   <li><strong>Third-party apps change.</strong> Expect to adjust node parameters and field mappings for your versions of n8n and each connected app.</li>
