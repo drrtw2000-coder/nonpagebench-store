@@ -12,6 +12,8 @@ Static storefront for six practical digital kits. Plain HTML and one local style
 
 ## Files
 
-- `index.html` — storefront page
+- `index.html` — storefront page (includes canonical link, head sitemap link and inert JSON-LD product metadata; no executable third-party scripts)
 - `site.css` — local stylesheet
+- `sitemap.xml` — lists the four live public Seed Tools surfaces
+- `llms.txt` — honest plain-text summary of products, free proofs and request-first clearinghouse (no checkout links)
 - `.nojekyll` — tells GitHub Pages to serve files as-is
