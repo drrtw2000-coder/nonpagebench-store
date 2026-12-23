@@ -1211,6 +1211,21 @@ a {
   color: var(--rust-deep);
 }
 
+
+.proof-more {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--rust);
+  background: var(--paper-deep);
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.proof-more a {
+  color: var(--rust-deep);
+  font-weight: 600;
+}
+
 @media (max-width: 860px) {
   .proof-grid {
     grid-template-columns: 1fr;
