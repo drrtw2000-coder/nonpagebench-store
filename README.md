@@ -18,3 +18,5 @@ Static storefront for six practical digital kits. Plain HTML and one local style
 - `sitemap.xml` — lists the four live public Seed Tools surfaces
 - `llms.txt` — honest plain-text summary of products, free proofs and request-first clearinghouse (no checkout links)
 - `.nojekyll` — tells GitHub Pages to serve files as-is
+- `.github/ISSUE_TEMPLATE/verified-build-request.yml` — public issue form for zero-upfront verified build requests (no label required)
+- `.github/ISSUE_TEMPLATE/config.yml` — keeps blank issues enabled so prefilled `issues/new` links still work

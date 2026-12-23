@@ -1,7 +1,6 @@
 name: Verified build request (zero-upfront)
 description: Request a zero-upfront $249/$299/$499 verified build. Public issue — never include secrets.
 title: "[Verified build request] "
-labels: ["verified-build-request"]
 body:
   - type: markdown
     attributes:
